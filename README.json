@@ -83,7 +83,7 @@
                 "open_issues": 191,
                 "owner": "NVlabs",
                 "repo": "stylegan3",
-                "stars": 6942,
+                "stars": 6941,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:14.928Z"
@@ -125,7 +125,7 @@
                 "open_issues": 296,
                 "owner": "CompVis",
                 "repo": "latent-diffusion",
-                "stars": 14197,
+                "stars": 14194,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:14.928Z"
@@ -167,7 +167,7 @@
                 "open_issues": 79,
                 "owner": "facebookresearch",
                 "repo": "DiT",
-                "stars": 8666,
+                "stars": 8665,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:14.928Z"
@@ -188,7 +188,7 @@
                 "open_issues": 87,
                 "owner": "yenchenlin",
                 "repo": "nerf-pytorch",
-                "stars": 6060,
+                "stars": 6058,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:14.928Z"
@@ -209,7 +209,7 @@
                 "open_issues": 722,
                 "owner": "graphdeco-inria",
                 "repo": "gaussian-splatting",
-                "stars": 24585,
+                "stars": 24597,
                 "topics": [
                   "computer-graphics",
                   "computer-vision",
@@ -241,7 +241,7 @@
                 "open_issues": 20,
                 "owner": "ytrock",
                 "repo": "THuman2.0-Dataset",
-                "stars": 382,
+                "stars": 381,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:14.928Z"
@@ -360,10 +360,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2025-06-22T02:41:21Z",
-                "open_issues": 372,
+                "open_issues": 371,
                 "owner": "Rudrabha",
                 "repo": "Wav2Lip",
-                "stars": 13295,
+                "stars": 13299,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:14.928Z"
@@ -465,10 +465,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2024-08-05T05:59:59Z",
-                "open_issues": 215,
+                "open_issues": 216,
                 "owner": "OpenTalker",
                 "repo": "video-retalking",
-                "stars": 7308,
+                "stars": 7307,
                 "topics": [
                   "lip-synchronization",
                   "siggraph-asia-2022",
@@ -494,7 +494,7 @@
                 "open_issues": 92,
                 "owner": "MRzzm",
                 "repo": "DINet",
-                "stars": 1131,
+                "stars": 1130,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:14.928Z"
@@ -515,7 +515,7 @@
                 "open_issues": 675,
                 "owner": "OpenTalker",
                 "repo": "SadTalker",
-                "stars": 14230,
+                "stars": 14232,
                 "topics": [
                   "audio-driven-talking-face",
                   "cvpr2023",
@@ -546,7 +546,7 @@
                 "open_issues": 46,
                 "owner": "ali-vilab",
                 "repo": "dreamtalk",
-                "stars": 1789,
+                "stars": 1788,
                 "topics": [
                   "audio-visual-learning",
                   "face-animation",
@@ -568,11 +568,11 @@
                 "id": 777554659,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-19T09:21:03Z",
+                "last_commit": "2026-11-30T09:55:12Z",
                 "open_issues": 178,
                 "owner": "TMElyralab",
                 "repo": "MuseTalk",
-                "stars": 7079,
+                "stars": 7094,
                 "topics": [
                   "lip-sync",
                   "virtualhumans"
@@ -596,7 +596,7 @@
                 "open_issues": 293,
                 "owner": "KlingAIResearch",
                 "repo": "LivePortrait",
-                "stars": 19621,
+                "stars": 19641,
                 "topics": [
                   "face-animation",
                   "image-animation",
@@ -622,7 +622,7 @@
                 "open_issues": 121,
                 "owner": "antgroup",
                 "repo": "echomimic",
-                "stars": 4339,
+                "stars": 4341,
                 "topics": [
                   "aaai2025",
                   "audio-driven-portrait-animations",
@@ -682,7 +682,7 @@
                 "open_issues": 56,
                 "owner": "YudongGuo",
                 "repo": "AD-NeRF",
-                "stars": 1071,
+                "stars": 1070,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:14.928Z"
@@ -703,7 +703,7 @@
                 "open_issues": 17,
                 "owner": "sstzal",
                 "repo": "DFRF",
-                "stars": 338,
+                "stars": 337,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:14.928Z"
@@ -724,7 +724,7 @@
                 "open_issues": 17,
                 "owner": "sstzal",
                 "repo": "DFRF",
-                "stars": 338,
+                "stars": 337,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:14.928Z"
@@ -745,7 +745,7 @@
                 "open_issues": 102,
                 "owner": "yerfor",
                 "repo": "GeneFace",
-                "stars": 2656,
+                "stars": 2655,
                 "topics": [
                   "nerf",
                   "pytorch",
@@ -770,7 +770,7 @@
                 "open_issues": 133,
                 "owner": "Fictionarry",
                 "repo": "ER-NeRF",
-                "stars": 1268,
+                "stars": 1267,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:10:14.928Z"
@@ -791,7 +791,7 @@
                 "open_issues": 134,
                 "owner": "yerfor",
                 "repo": "GeneFacePlusPlus",
-                "stars": 1806,
+                "stars": 1805,
                 "topics": [
                   "nerf",
                   "talking-face-generation"
@@ -815,7 +815,7 @@
                 "open_issues": 123,
                 "owner": "ZiqiaoPeng",
                 "repo": "SyncTalk",
-                "stars": 1624,
+                "stars": 1623,
                 "topics": [
                   "audio-driven-talking-face",
                   "cvpr",
@@ -915,7 +915,7 @@
                     "open_issues": 83,
                     "owner": "HumanAIGC",
                     "repo": "AnimateAnyone",
-                    "stars": 14784,
+                    "stars": 14783,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:10:14.928Z"
@@ -978,7 +978,7 @@
                     "open_issues": 49,
                     "owner": "fudan-generative-vision",
                     "repo": "champ",
-                    "stars": 4264,
+                    "stars": 4265,
                     "topics": [
                       "human-animation",
                       "image-animatioln",
@@ -1031,7 +1031,7 @@
                     "open_issues": 57,
                     "owner": "TMElyralab",
                     "repo": "MusePose",
-                    "stars": 2723,
+                    "stars": 2725,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:10:14.928Z"
@@ -1052,7 +1052,7 @@
                     "open_issues": 52,
                     "owner": "JIA-Lab-research",
                     "repo": "ControlNeXt",
-                    "stars": 1647,
+                    "stars": 1646,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:10:14.928Z"
@@ -1089,7 +1089,7 @@
             "open_issues": 405,
             "owner": "TencentARC",
             "repo": "GFPGAN",
-            "stars": 37734,
+            "stars": 37735,
             "topics": [
               "deep-learning",
               "face-restoration",
@@ -1118,7 +1118,7 @@
             "open_issues": 360,
             "owner": "CMU-Perceptual-Computing-Lab",
             "repo": "openpose",
-            "stars": 34622,
+            "stars": 34625,
             "topics": [
               "caffe",
               "computer-vision",
@@ -1186,11 +1186,11 @@
             "id": 733283939,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T04:32:48Z",
+            "last_commit": "2026-11-30T07:34:38Z",
             "open_issues": 241,
             "owner": "lipku",
             "repo": "LiveTalking",
-            "stars": 11477,
+            "stars": 11543,
             "topics": [
               "aigc",
               "digihuman",
@@ -1225,7 +1225,7 @@
             "open_issues": 361,
             "owner": "TadasBaltrusaitis",
             "repo": "OpenFace",
-            "stars": 7809,
+            "stars": 7808,
             "topics": []
           },
           "first_seen": "2026-08-29T02:10:14.928Z"
@@ -1246,7 +1246,7 @@
             "open_issues": 70,
             "owner": "open-mmlab",
             "repo": "mmagic",
-            "stars": 7485,
+            "stars": 7487,
             "topics": [
               "aigc",
               "computer-vision",
@@ -1308,7 +1308,7 @@
             "open_issues": 33,
             "owner": "zju3dv",
             "repo": "EasyVolcap",
-            "stars": 1600,
+            "stars": 1601,
             "topics": []
           },
           "first_seen": "2026-08-29T02:10:14.928Z"
@@ -1398,7 +1398,7 @@
                 "open_issues": 15,
                 "owner": "QwenAudio",
                 "repo": "SenseVoice",
-                "stars": 9839,
+                "stars": 9846,
                 "topics": [
                   "asr",
                   "audio-analysis",
@@ -1444,10 +1444,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-05-25T18:15:40Z",
-                "open_issues": 619,
+                "open_issues": 614,
                 "owner": "QwenAudio",
                 "repo": "CosyVoice",
-                "stars": 24568,
+                "stars": 24587,
                 "topics": [
                   "audio-generation",
                   "cantonese",
@@ -1516,10 +1516,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-11-11T16:26:18Z",
-                "open_issues": 1,
+                "open_issues": 0,
                 "owner": "RVC-Boss",
                 "repo": "GPT-SoVITS",
-                "stars": 78,
+                "stars": 98,
                 "topics": []
               },
               "first_seen": "2026-11-24T04:16:45.618Z"
@@ -1543,11 +1543,11 @@
                 "id": 839428333,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T17:47:47Z",
-                "open_issues": 88,
+                "last_commit": "2026-12-01T06:44:57Z",
+                "open_issues": 93,
                 "owner": "huggingface",
                 "repo": "speech-to-speech",
-                "stars": 13816,
+                "stars": 13820,
                 "topics": [
                   "ai",
                   "assistant",
@@ -1593,7 +1593,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:19:16.552Z",
+    "last_updated": "2026-12-01T08:56:48.181Z",
     "original_repository_info": {
       "archived": false,
       "description": "📖 A curated list of resources dedicated to avatar.",
